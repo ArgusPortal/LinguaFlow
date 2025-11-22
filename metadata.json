@@ -1,0 +1,7 @@
+{
+  "name": "LinguaFlow Live",
+  "description": "A real-time conversational language learning partner powered by Gemini 2.5 Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
